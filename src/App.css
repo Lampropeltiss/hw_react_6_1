@@ -1,0 +1,60 @@
+#root {
+    border: none;
+    width: 100%;
+}
+
+.app {
+    width: fit-content;
+    margin: auto;
+    user-select: none;
+}
+
+.app-color {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+
+    &.light {
+        background-color: rgb(170, 170, 170);
+    }
+
+    &.dark {
+        background-color: black;
+    }
+
+}
+
+
+.toggle {
+    margin: auto;
+    display: flex;
+    font-size: 20px;
+    color: white;
+}
+
+.brick {
+    padding: 20px;
+    border-radius: 15px;
+    background-color: black;
+    border: silver solid 3px;
+}
+
+.toggle-button {
+    &:hover {
+        cursor: pointer;
+        background-color: rgb(66, 66, 66);
+    }
+
+    &:active {
+        background-color: black;
+    }
+
+}
+
+.toggle-label {
+    cursor: default;
+}
